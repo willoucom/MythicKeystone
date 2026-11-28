@@ -13,11 +13,11 @@
   },
   "dependencies": {
     "@astrojs/sitemap": "^3.7.2",
-    "astro": "^5.0.0"
+    "astro": "^7.4.7"
   },
   "devDependencies": {
     "sass": "^1.83.0",
-    "sharp": "^0.33.0",
+    "sharp": "^0.35.5",
     "wasmoon": "^1.16.0"
   }
 }
